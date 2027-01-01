@@ -655,6 +655,7 @@ Page:
           type: enum
           literals:
           - console
+          - consoleText
           - dialog
           - dialogClosed
           - fileChooser
